@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CyberScan</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>CyberScan - Network Scanner</h1>
+
+<form method="POST">
+    <input type="text" name="ip" placeholder="Enter IP Address" required>
+    <button type="submit">Scan</button>
+</form>
+
+<br>
+
+<table border="1">
+    <tr>
+        <th>Port</th>
+        <th>Service</th>
+        <th>Status</th>
+    </tr>
+
+    {% for item in results %}
+    <tr>
+        <td>{{ item.port }}</td>
+        <td>{{ item.service }}</td>
+        <td>{{ item.state }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+</body>
+</html>
