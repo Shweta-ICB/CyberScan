@@ -26,3 +26,36 @@ This project was developed as a learning project to understand practical applica
 - HTML
 - CSS
 - Linux (Kali Linux)
+## How It Works
+
+1. User enters the target IP address or domain through the web interface.
+2. Flask receives the input and sends the request to the Nmap scanner.
+3. Nmap performs the network scan.
+4. The scan results are processed and displayed on the webpage.
+
+## Learning Outcomes
+
+By developing this project, I learned:
+
+- Basics of network reconnaissance
+- Working of Nmap and port scanning
+- Flask web application development
+- Python integration with cybersecurity tools
+- Importance of identifying exposed services in a network
+
+## Future Enhancements
+
+- Add vulnerability detection
+- Add OS and service version detection
+- Generate downloadable scan reports
+- Improve UI design
+- Add user authentication
+
+## Disclaimer
+
+This project is created for educational purposes only. Network scanning should only be performed on systems where proper authorization is available.
+
+## Author
+
+**Shweta**  
+Cyber Security Student
